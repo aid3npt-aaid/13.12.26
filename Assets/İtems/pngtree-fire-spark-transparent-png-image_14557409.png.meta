@@ -1,0 +1,1497 @@
+fileFormatVersion: 2
+guid: f96d459f39d9d8e4e94bca9879f13d0b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5544109830706763902
+    second: pngtree-fire-spark-transparent-png-image_14557409_0
+  - first:
+      213: 8352603046500217633
+    second: pngtree-fire-spark-transparent-png-image_14557409_1
+  - first:
+      213: 7498912006479064335
+    second: pngtree-fire-spark-transparent-png-image_14557409_2
+  - first:
+      213: 9136830341403527489
+    second: pngtree-fire-spark-transparent-png-image_14557409_3
+  - first:
+      213: 5031578679392732987
+    second: pngtree-fire-spark-transparent-png-image_14557409_4
+  - first:
+      213: 4013196764189140247
+    second: pngtree-fire-spark-transparent-png-image_14557409_5
+  - first:
+      213: 8975818769813111391
+    second: pngtree-fire-spark-transparent-png-image_14557409_6
+  - first:
+      213: 1184762521739185566
+    second: pngtree-fire-spark-transparent-png-image_14557409_7
+  - first:
+      213: -8895300349016180474
+    second: pngtree-fire-spark-transparent-png-image_14557409_8
+  - first:
+      213: 11748710482828089
+    second: pngtree-fire-spark-transparent-png-image_14557409_9
+  - first:
+      213: -6036199417902044843
+    second: pngtree-fire-spark-transparent-png-image_14557409_10
+  - first:
+      213: -7092696161430988106
+    second: pngtree-fire-spark-transparent-png-image_14557409_11
+  - first:
+      213: 7690178080775309626
+    second: pngtree-fire-spark-transparent-png-image_14557409_12
+  - first:
+      213: 225864616192606724
+    second: pngtree-fire-spark-transparent-png-image_14557409_13
+  - first:
+      213: -5046461284688036661
+    second: pngtree-fire-spark-transparent-png-image_14557409_14
+  - first:
+      213: -4375965883264342344
+    second: pngtree-fire-spark-transparent-png-image_14557409_15
+  - first:
+      213: -760993381589007611
+    second: pngtree-fire-spark-transparent-png-image_14557409_16
+  - first:
+      213: 6452068820606574207
+    second: pngtree-fire-spark-transparent-png-image_14557409_17
+  - first:
+      213: -531558037896593334
+    second: pngtree-fire-spark-transparent-png-image_14557409_18
+  - first:
+      213: -130757275363467438
+    second: pngtree-fire-spark-transparent-png-image_14557409_19
+  - first:
+      213: -4132365780461439856
+    second: pngtree-fire-spark-transparent-png-image_14557409_20
+  - first:
+      213: -8311206605297442914
+    second: pngtree-fire-spark-transparent-png-image_14557409_21
+  - first:
+      213: -443748692819618899
+    second: pngtree-fire-spark-transparent-png-image_14557409_22
+  - first:
+      213: -7357880771911981348
+    second: pngtree-fire-spark-transparent-png-image_14557409_23
+  - first:
+      213: -1984142211002346655
+    second: pngtree-fire-spark-transparent-png-image_14557409_24
+  - first:
+      213: -2124767104841072038
+    second: pngtree-fire-spark-transparent-png-image_14557409_25
+  - first:
+      213: 7652062013128019382
+    second: pngtree-fire-spark-transparent-png-image_14557409_26
+  - first:
+      213: -4557332240918198039
+    second: pngtree-fire-spark-transparent-png-image_14557409_27
+  - first:
+      213: -2465046880384071472
+    second: pngtree-fire-spark-transparent-png-image_14557409_28
+  - first:
+      213: -3909615541018189447
+    second: pngtree-fire-spark-transparent-png-image_14557409_29
+  - first:
+      213: 4794082528593511854
+    second: pngtree-fire-spark-transparent-png-image_14557409_30
+  - first:
+      213: 5292605430626098480
+    second: pngtree-fire-spark-transparent-png-image_14557409_31
+  - first:
+      213: 5277494173166840948
+    second: pngtree-fire-spark-transparent-png-image_14557409_32
+  - first:
+      213: 9191829603838272020
+    second: pngtree-fire-spark-transparent-png-image_14557409_33
+  - first:
+      213: 6794777332306680458
+    second: pngtree-fire-spark-transparent-png-image_14557409_34
+  - first:
+      213: 8855722394256730499
+    second: pngtree-fire-spark-transparent-png-image_14557409_35
+  - first:
+      213: -743835306078860471
+    second: pngtree-fire-spark-transparent-png-image_14557409_36
+  - first:
+      213: 6114193024265437609
+    second: pngtree-fire-spark-transparent-png-image_14557409_37
+  - first:
+      213: 6309748339946025701
+    second: pngtree-fire-spark-transparent-png-image_14557409_38
+  - first:
+      213: -2265778957474979816
+    second: pngtree-fire-spark-transparent-png-image_14557409_39
+  - first:
+      213: 932042955748716051
+    second: pngtree-fire-spark-transparent-png-image_14557409_40
+  - first:
+      213: 222143948100830422
+    second: pngtree-fire-spark-transparent-png-image_14557409_41
+  - first:
+      213: -825579704673910018
+    second: pngtree-fire-spark-transparent-png-image_14557409_42
+  - first:
+      213: 4276944557829935869
+    second: pngtree-fire-spark-transparent-png-image_14557409_43
+  - first:
+      213: 1704484962064163795
+    second: pngtree-fire-spark-transparent-png-image_14557409_44
+  - first:
+      213: -1676587056960036797
+    second: pngtree-fire-spark-transparent-png-image_14557409_45
+  - first:
+      213: 6362214162443102164
+    second: pngtree-fire-spark-transparent-png-image_14557409_46
+  - first:
+      213: -3722824920366452159
+    second: pngtree-fire-spark-transparent-png-image_14557409_47
+  - first:
+      213: 8119410482075014758
+    second: pngtree-fire-spark-transparent-png-image_14557409_48
+  - first:
+      213: 3540640868432781312
+    second: pngtree-fire-spark-transparent-png-image_14557409_49
+  - first:
+      213: -2318057603666871788
+    second: pngtree-fire-spark-transparent-png-image_14557409_50
+  - first:
+      213: 6292891176931773890
+    second: pngtree-fire-spark-transparent-png-image_14557409_51
+  - first:
+      213: 3484066321781694250
+    second: pngtree-fire-spark-transparent-png-image_14557409_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_0
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 337
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287e8f0ab7d5f03b0800000000000000
+      internalID: -5544109830706763902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_1
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 344
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123bd7087386ae370800000000000000
+      internalID: 8352603046500217633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_2
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 313
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0da81c2dbc711860800000000000000
+      internalID: 7498912006479064335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_3
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 349
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1494e5859ca8cce70800000000000000
+      internalID: 9136830341403527489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_4
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 339
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3702a48622c3d540800000000000000
+      internalID: 5031578679392732987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 259
+        width: 129
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715ad37b13db1b730800000000000000
+      internalID: 4013196764189140247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_6
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 322
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f528efe7d93809c70800000000000000
+      internalID: 8975818769813111391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_7
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 332
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9dc5738c3f117010800000000000000
+      internalID: 1184762521739185566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_8
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 314
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6097b7e367b8d8480800000000000000
+      internalID: -8895300349016180474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_9
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 295
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bd5e2d36db92000800000000000000
+      internalID: 11748710482828089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_10
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 321
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559678e4c9c1b3ca0800000000000000
+      internalID: -6036199417902044843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_11
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 221
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba112e7b6ea19d90800000000000000
+      internalID: -7092696161430988106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_12
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 303
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a398b1c583009ba60800000000000000
+      internalID: 7690178080775309626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_13
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 283
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4028d77fbae622300800000000000000
+      internalID: 225864616192606724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_14
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 295
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc7869e23e57f9b0800000000000000
+      internalID: -5046461284688036661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_15
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 266
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6eccac6327543c0800000000000000
+      internalID: -4375965883264342344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_16
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 266
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503c6f52d886075f0800000000000000
+      internalID: -760993381589007611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_17
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 284
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ed0a6686a5a8950800000000000000
+      internalID: 6452068820606574207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_18
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 280
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a408ba5e7c68f98f0800000000000000
+      internalID: -531558037896593334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_19
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 275
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f992a63f47f2ef0800000000000000
+      internalID: -130757275363467438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_20
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 288
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094bd958733e6a6c0800000000000000
+      internalID: -4132365780461439856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_21
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 274
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f9d5c80a9a8ac80800000000000000
+      internalID: -8311206605297442914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_22
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 254
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da351fa3aec77d9f0800000000000000
+      internalID: -443748692819618899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_23
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 259
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd66282fb6e83e990800000000000000
+      internalID: -7357880771911981348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_24
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 263
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163d859eb29e674e0800000000000000
+      internalID: -1984142211002346655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_25
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 259
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52438d539f4382e0800000000000000
+      internalID: -2124767104841072038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_26
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 242
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd81cbcbd5913a60800000000000000
+      internalID: 7652062013128019382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_27
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 248
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8c2a0097a11c0c0800000000000000
+      internalID: -4557332240918198039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_28
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 235
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8c5043ce46acdd0800000000000000
+      internalID: -2465046880384071472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_29
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 226
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971a34521614eb9c0800000000000000
+      internalID: -3909615541018189447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_30
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 234
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea509bcd8a0088240800000000000000
+      internalID: 4794082528593511854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_31
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 232
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d95c4099c137940800000000000000
+      internalID: 5292605430626098480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_32
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 198
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cadc73dfc6d3940800000000000000
+      internalID: 5277494173166840948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_33
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 139
+        width: 44
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41223b40350ff8f70800000000000000
+      internalID: 9191829603838272020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_34
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 173
+        width: 40
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a1404cbf5eb4e50800000000000000
+      internalID: 6794777332306680458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_35
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 221
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389e4231998d5ea70800000000000000
+      internalID: 8855722394256730499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_36
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 209
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b86c9eabd5da5f0800000000000000
+      internalID: -743835306078860471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_37
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 189
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a14383492af9d450800000000000000
+      internalID: 6114193024265437609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_38
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 198
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2f7984faab09750800000000000000
+      internalID: 6309748339946025701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_39
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 194
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8102624fa065e80e0800000000000000
+      internalID: -2265778957474979816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_40
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 195
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31eaecc41284fec00800000000000000
+      internalID: 932042955748716051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_41
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 191
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d48d8b6eb6351300800000000000000
+      internalID: 222143948100830422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_42
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 192
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2c329f1a3fa84f0800000000000000
+      internalID: -825579704673910018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_43
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 187
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df25e754a62ca5b30800000000000000
+      internalID: 4276944557829935869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_44
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 133
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d364d0da0c87a710800000000000000
+      internalID: 1704484962064163795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_45
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 159
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34021e264f09bb8e0800000000000000
+      internalID: -1676587056960036797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_46
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 146
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7616182102b4850800000000000000
+      internalID: 6362214162443102164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_47
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 154
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142f594957ed55cc0800000000000000
+      internalID: -3722824920366452159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_48
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 120
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6661aa1a0d0fda070800000000000000
+      internalID: 8119410482075014758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_49
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 20
+        width: 98
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000aa285c12e22130800000000000000
+      internalID: 3540640868432781312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_50
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 75
+        width: 76
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41afa8c14ea94dfd0800000000000000
+      internalID: -2318057603666871788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_51
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 97
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd453b2f27d45750800000000000000
+      internalID: 6292891176931773890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-fire-spark-transparent-png-image_14557409_52
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 45
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f13bb3cd3e95030800000000000000
+      internalID: 3484066321781694250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pngtree-fire-spark-transparent-png-image_14557409_0: -5544109830706763902
+      pngtree-fire-spark-transparent-png-image_14557409_1: 8352603046500217633
+      pngtree-fire-spark-transparent-png-image_14557409_10: -6036199417902044843
+      pngtree-fire-spark-transparent-png-image_14557409_11: -7092696161430988106
+      pngtree-fire-spark-transparent-png-image_14557409_12: 7690178080775309626
+      pngtree-fire-spark-transparent-png-image_14557409_13: 225864616192606724
+      pngtree-fire-spark-transparent-png-image_14557409_14: -5046461284688036661
+      pngtree-fire-spark-transparent-png-image_14557409_15: -4375965883264342344
+      pngtree-fire-spark-transparent-png-image_14557409_16: -760993381589007611
+      pngtree-fire-spark-transparent-png-image_14557409_17: 6452068820606574207
+      pngtree-fire-spark-transparent-png-image_14557409_18: -531558037896593334
+      pngtree-fire-spark-transparent-png-image_14557409_19: -130757275363467438
+      pngtree-fire-spark-transparent-png-image_14557409_2: 7498912006479064335
+      pngtree-fire-spark-transparent-png-image_14557409_20: -4132365780461439856
+      pngtree-fire-spark-transparent-png-image_14557409_21: -8311206605297442914
+      pngtree-fire-spark-transparent-png-image_14557409_22: -443748692819618899
+      pngtree-fire-spark-transparent-png-image_14557409_23: -7357880771911981348
+      pngtree-fire-spark-transparent-png-image_14557409_24: -1984142211002346655
+      pngtree-fire-spark-transparent-png-image_14557409_25: -2124767104841072038
+      pngtree-fire-spark-transparent-png-image_14557409_26: 7652062013128019382
+      pngtree-fire-spark-transparent-png-image_14557409_27: -4557332240918198039
+      pngtree-fire-spark-transparent-png-image_14557409_28: -2465046880384071472
+      pngtree-fire-spark-transparent-png-image_14557409_29: -3909615541018189447
+      pngtree-fire-spark-transparent-png-image_14557409_3: 9136830341403527489
+      pngtree-fire-spark-transparent-png-image_14557409_30: 4794082528593511854
+      pngtree-fire-spark-transparent-png-image_14557409_31: 5292605430626098480
+      pngtree-fire-spark-transparent-png-image_14557409_32: 5277494173166840948
+      pngtree-fire-spark-transparent-png-image_14557409_33: 9191829603838272020
+      pngtree-fire-spark-transparent-png-image_14557409_34: 6794777332306680458
+      pngtree-fire-spark-transparent-png-image_14557409_35: 8855722394256730499
+      pngtree-fire-spark-transparent-png-image_14557409_36: -743835306078860471
+      pngtree-fire-spark-transparent-png-image_14557409_37: 6114193024265437609
+      pngtree-fire-spark-transparent-png-image_14557409_38: 6309748339946025701
+      pngtree-fire-spark-transparent-png-image_14557409_39: -2265778957474979816
+      pngtree-fire-spark-transparent-png-image_14557409_4: 5031578679392732987
+      pngtree-fire-spark-transparent-png-image_14557409_40: 932042955748716051
+      pngtree-fire-spark-transparent-png-image_14557409_41: 222143948100830422
+      pngtree-fire-spark-transparent-png-image_14557409_42: -825579704673910018
+      pngtree-fire-spark-transparent-png-image_14557409_43: 4276944557829935869
+      pngtree-fire-spark-transparent-png-image_14557409_44: 1704484962064163795
+      pngtree-fire-spark-transparent-png-image_14557409_45: -1676587056960036797
+      pngtree-fire-spark-transparent-png-image_14557409_46: 6362214162443102164
+      pngtree-fire-spark-transparent-png-image_14557409_47: -3722824920366452159
+      pngtree-fire-spark-transparent-png-image_14557409_48: 8119410482075014758
+      pngtree-fire-spark-transparent-png-image_14557409_49: 3540640868432781312
+      pngtree-fire-spark-transparent-png-image_14557409_5: 4013196764189140247
+      pngtree-fire-spark-transparent-png-image_14557409_50: -2318057603666871788
+      pngtree-fire-spark-transparent-png-image_14557409_51: 6292891176931773890
+      pngtree-fire-spark-transparent-png-image_14557409_52: 3484066321781694250
+      pngtree-fire-spark-transparent-png-image_14557409_6: 8975818769813111391
+      pngtree-fire-spark-transparent-png-image_14557409_7: 1184762521739185566
+      pngtree-fire-spark-transparent-png-image_14557409_8: -8895300349016180474
+      pngtree-fire-spark-transparent-png-image_14557409_9: 11748710482828089
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
